@@ -1,0 +1,22 @@
+[
+    {
+        "abend": "S0C7",
+        "cause": "Data exception due to non-numeric data in a numeric field.",
+        "resolution": "Check input files and validate numeric fields before processing."
+    },
+    {
+        "abend": "S0C4",
+        "cause": "Protection exception caused by invalid memory access.",
+        "resolution": "Check pointers, table indexes, and storage allocation."
+    },
+    {
+        "abend": "S222",
+        "cause": "Job was cancelled by operator or scheduler.",
+        "resolution": "Check scheduler logs and operator actions."
+    },
+    {
+        "abend": "S322",
+        "cause": "CPU time limit exceeded.",
+        "resolution": "Optimize the program or increase the CPU time limit."
+    }
+]
